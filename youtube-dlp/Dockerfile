@@ -15,7 +15,7 @@ LABEL \
 # Upstream version tracked by auto-upgrade (.updates/youtube-dlp.sh).
 # Informational only: yt-dlp is installed from pip (unpinned) so a version
 # bump triggers a rebuild that picks up the latest release.
-ARG YOUTUBE_DLP_VERSION="2026.12.06"
+ARG YOUTUBE_DLP_VERSION="2026.12.12"
 
 RUN apk add --no-cache \
     bash \
