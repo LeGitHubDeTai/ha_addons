@@ -1,6 +1,6 @@
 FROM ghcr.io/hassio-addons/base:21.0.0
 
-ARG DRAWIO_VERSION="33.0.3"
+ARG DRAWIO_VERSION="33.0.7"
 
 RUN apk add --no-cache unzip curl nginx
 
